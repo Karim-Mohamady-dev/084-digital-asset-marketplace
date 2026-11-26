@@ -1,0 +1,172 @@
+{
+  "nav": {
+    "skip": "Skip to content",
+    "browse": "Browse",
+    "how": "How it works",
+    "faq": "FAQ",
+    "language": "Language",
+    "menu": "Menu"
+  },
+  "filters": {
+    "all": "All",
+    "featured": "Featured",
+    "priceAsc": "Price, low to high",
+    "priceDesc": "Price, high to low",
+    "rating": "Highest rated",
+    "price": "Price",
+    "anyPrice": "Any price",
+    "date": "Date",
+    "anyDate": "Any date",
+    "clear": "Clear filters",
+    "saved": "Saved"
+  },
+  "card": {
+    "details": "Details",
+    "addCart": "Add to cart",
+    "save": "Save"
+  },
+  "detail": {
+    "reviewsNote": "sample reviews",
+    "action": "Send an inquiry",
+    "close": "Close"
+  },
+  "form": {
+    "title": "Ask about this asset",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "date": "Preferred date (optional)",
+    "message": "Message",
+    "note": "Saved on this device only. Nothing is sent in this demo.",
+    "submit": "Save inquiry",
+    "errName": "Enter your name.",
+    "errEmail": "Enter a valid email address."
+  },
+  "cart": {
+    "open": "Open cart",
+    "title": "Your cart",
+    "demoNote": "Demo checkout. No payment is taken.",
+    "doneTitle": "Demo order saved",
+    "doneBody": "Your demo order was saved in this browser. No payment was taken.",
+    "continue": "Continue browsing",
+    "empty": "Your cart is empty.",
+    "browse": "Browse the catalogue",
+    "total": "Total",
+    "checkout": "Place demo order",
+    "decrease": "Decrease quantity",
+    "increase": "Increase quantity",
+    "remove": "Remove item"
+  },
+  "faq": {
+    "title": "Questions, answered",
+    "items": [
+      {
+        "q": "How does demo checkout work?",
+        "a": "Add items to the cart, enter your name and email, and confirm. No payment is taken and the order is saved in your browser only."
+      },
+      {
+        "q": "What licence do files include?",
+        "a": "Each listing states its licence in the description. Demo listings include a single project commercial licence."
+      },
+      {
+        "q": "Can I download a file before buying?",
+        "a": "Demo listings do not include real downloads. The detail view shows formats and what is included."
+      },
+      {
+        "q": "How do I find a specific style?",
+        "a": "Use the search box for keywords and the category chips to narrow by asset type."
+      },
+      {
+        "q": "Where is my cart saved?",
+        "a": "In your browser on this device. Clearing site data removes it."
+      },
+      {
+        "q": "Can I sell my own assets here?",
+        "a": "This demo has no seller onboarding. Listings are sample data for demonstration."
+      }
+    ]
+  },
+  "footer": {
+    "demo": "Demo project. Sample data only.",
+    "privacy": "Privacy policy",
+    "terms": "Terms",
+    "demo404": "Demo 404 page"
+  },
+  "legal": {
+    "privacyBody": "This is a demo project. It stores your language choice, favourites, cart and form entries in your browser only. No personal data is sent to any server.",
+    "termsBody": "This is a demo project with sample listings and demo prices. Nothing on this site is a real offer, a real booking or a real purchase."
+  },
+  "states": {
+    "loading": "Loading listings",
+    "emptyTitle": "No results match your filters",
+    "emptyBody": "Try a different search word, or clear the filters to see the full list again.",
+    "emptyAction": "Clear filters",
+    "saveError": "Saving failed. Your browser storage may be full or unavailable.",
+    "savedNote": "Requests saved on this device:"
+  },
+  "cookie": {
+    "title": "Cookies in this demo",
+    "body": "This demo stores preferences in your browser only. Accept to remember your choices on this device.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "toast": {
+    "addedCart": "Added to cart.",
+    "formSaved": "Saved on this device.",
+    "orderSaved": "Demo order saved."
+  },
+  "notFound": {
+    "title": "This page does not exist",
+    "body": "The link you followed is not part of this demo. Go back to the main page to continue browsing.",
+    "back": "Back to the main page"
+  },
+  "brand": {
+    "name": "PixelVault"
+  },
+  "hero": {
+    "badge": "Demo marketplace",
+    "title": "Design assets ready to download and use",
+    "subtitle": "Browse templates, fonts, graphics and illustrations from independent creators. Every file includes a commercial licence for one project.",
+    "cta": "Browse assets",
+    "proof": "Sample catalogue for demonstration. Prices are demo values and checkout is a demo only."
+  },
+  "tagline": "Good design starts with good files. Find the asset, download it, and get back to the work that matters.",
+  "benefits": {
+    "title": "Why this works",
+    "items": [
+      "Licences made clear",
+      "Files that open anywhere",
+      "Creators get paid fairly"
+    ],
+    "descs": [
+      "Each listing states exactly what the licence covers before you buy.",
+      "Standard formats that work in the tools you already use.",
+      "Demo checkout shows how a purchase would be recorded and stored."
+    ]
+  },
+  "how": {
+    "title": "How it works",
+    "steps": [
+      "Search and filter",
+      "Add to cart",
+      "Check out in demo mode"
+    ],
+    "descs": [
+      "Filter by category, price or rating to narrow the catalogue.",
+      "Collect the files you need in one cart.",
+      "Enter your details. Nothing is charged and the order is saved locally."
+    ]
+  },
+  "listings": {
+    "title": "Browse the catalogue",
+    "subtitle": "Sample assets. Add items to the cart and try the demo checkout.",
+    "searchLabel": "Search listings",
+    "searchPlaceholder": "Search by name, place or keyword",
+    "results": "results"
+  },
+  "final": {
+    "title": "Find the file your project is missing",
+    "body": "Search the catalogue and try the demo checkout. Your cart and inquiries stay on your device.",
+    "cta": "Browse assets"
+  }
+}
